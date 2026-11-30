@@ -31,12 +31,18 @@ export default function WorksIndexList({ works }) {
                                 <header>
                                     <p>FILE_{String(index + 1).padStart(2, '0')}</p>
                                 </header>
-                                <div className="worksIndex__image">
-                                    <img src={work.image} alt={work.title} />
+                                <div className="worksIndex__body">
+                                    <div className="worksIndex__image">
+                                        <img src={work.image} alt={work.title} />
+                                    </div>
+                                    <div className="worksIndex__text">
+                                        <p className="worksIndex__label">{String(index + 1).padStart(2, '0')} / {work.category}</p>
+                                        <h3 className="worksIndex__name">{work.title}</h3>
+                                        <p className="worksIndex__tech">{work.tech.map(item =>
+                                            <span>{item}</span>
+                                        )}</p>
+                                    </div>
                                 </div>
-                                <p className="workIndex__label">{work.category}</p>
-                                <h3 className="worksIndex__name">{work.title}</h3>
-                                <div className="worksIndex__tech">{work.tech.join(' / ')}</div>
                             </article>
                         );
                     })

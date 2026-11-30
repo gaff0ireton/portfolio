@@ -337,6 +337,12 @@
 
     &Index {
 
+        header {
+            p {
+                color: $mainColor;
+            }
+        }
+
         &__inner {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
@@ -347,11 +353,32 @@
             font-size: 1.25rem;
         }
 
-        &__image {
-            mask-image: url('../../assets/images/img_works_frame.svg');
-            mask-size: 100% 100%;
-            mask-repeat: no-repeat;
-            mask-position: center;
+        &__image {}
+
+        &__body {
+            border: 1px solid $subColor;
+        }
+
+        &__text {
+            padding: 1rem;
+        }
+
+        &__tech {
+            display: flex;
+            gap: .5rem;
+            font-size: .75rem;
+            color: $mainColor;
+
+            span {
+                border: 1px solid $subColor;
+                padding: .25rem .5rem;
+            }
+        }
+
+        &__name {
+            border-bottom: 1px solid $subColor;
+            padding-bottom: 1rem;
+            margin-bottom: 1rem;
         }
 
         &__heading {

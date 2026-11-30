@@ -64,7 +64,7 @@ export const works: Work[] = [
         category: "WEB AP",
         role: ["コーディング", "デザイン"],
         year: "2026/10",
-        tech: ["Astro", "SCSS", "TypeScript"],
+        tech: ["Astro", "React", "SCSS", "TypeScript"],
         type: "personal works",
         description:
             "自分用gitコマンド検索アプリ。",
@@ -110,7 +110,7 @@ export const works: Work[] = [
         tech: ["HTML", "SCSS", "JavaScript"],
         type: "client works",
         description:
-            "花王株式会社「メリット osolo」のコーディングを担当しました。\nレスポンシブ対応、アニメーション実装など。",
+            "「氣志團万博2025 推し活応援部」のコーディングを担当しました。\nレスポンシブ対応、アニメーション実装、スライダー実装など。",
         image: "../images/osolo.webp",
         url: "https://www.epson.jp/ec/event/kbpk2025/",
     },
@@ -134,7 +134,7 @@ export const works: Work[] = [
         category: "WEB SITE",
         role: ["コーディング", "デザイン"],
         year: "2026/11",
-        tech: ["HTML", "SCSS", "JavaScript"],
+        tech: ["HTML", "CSS", "JavaScript"],
         type: "personal works",
         description:
             "訓練校でのチーム制作で、架空のカフェサイトを制作しました。",
