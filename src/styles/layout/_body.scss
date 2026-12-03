@@ -67,6 +67,10 @@ label {
 
 button {
   outline: none;
+
+  &:focus-visible {
+    outline: auto;
+  }
 }
 
 ::-webkit-scrollbar {
