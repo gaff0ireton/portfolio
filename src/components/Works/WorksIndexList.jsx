@@ -35,7 +35,7 @@ export default function WorksIndexList({ works }) {
                                         <p className="worksIndex__label">{String(index + 1).padStart(2, '0')} / {work.category}</p>
                                         <h3 className="worksIndex__name">{work.title}</h3>
                                         <p className="worksIndex__tech">{work.tech.map(item =>
-                                            <span>{item}</span>
+                                            <span key={item}>{item}</span>
                                         )}</p>
                                     </div>
                                     <button
