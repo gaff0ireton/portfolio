@@ -23,10 +23,6 @@ export default function WorksIndexList({ works }) {
                             <article
                                 className="worksIndex__item view-project"
                                 data-work-id={work.id}
-                                onClick={() => {
-                                    setShow(true)
-                                    setCurrentIndex(index)
-                                }}
                                 key={work.id}>
                                 <header>
                                     <p>FILE_{String(index + 1).padStart(2, '0')}</p>
@@ -42,6 +38,16 @@ export default function WorksIndexList({ works }) {
                                             <span>{item}</span>
                                         )}</p>
                                     </div>
+                                    <button
+                                        className='worksIndex__button'
+                                        type='button'
+                                        onClick={() => {
+                                            setShow(true)
+                                            setCurrentIndex(index)
+                                        }}>
+                                        <span>&gt;_ VIEW PROJECT</span>
+                                        <span>→</span>
+                                    </button>
                                 </div>
                             </article>
                         );
