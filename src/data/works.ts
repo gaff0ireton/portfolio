@@ -29,7 +29,7 @@ export const works: Work[] = [
             "花王株式会社「メリット osolo」のコーディングを担当しました。\nレスポンシブ対応、アニメーション実装など。",
         remarks: "",
         image: "../images/osolo.webp",
-        url: "https://example.com",
+        url: "https://www.kao.co.jp/merit/osolo/",
     },
     {
         id: 2,
@@ -42,7 +42,7 @@ export const works: Work[] = [
         description:
             "本サイト。\nデザインから実装までを担当。",
         image: "../images/osolo.webp",
-        url: "https://jp.rohto.com/digieye/",
+        url: "https://gaff0ireton.github.io/portfolio/",
     },
     {
         id: 3,
@@ -110,7 +110,7 @@ export const works: Work[] = [
         tech: ["HTML", "SCSS", "JavaScript"],
         type: "client works",
         description:
-            "「氣志團万博2025 推し活応援部」のコーディングを担当しました。\nレスポンシブ対応、アニメーション実装、スライダー実装など。",
+            "エプソン「氣志團万博2025 推し活応援部」のコーディングを担当しました。\nレスポンシブ対応、アニメーション実装、スライダー実装など。",
         image: "../images/osolo.webp",
         url: "https://www.epson.jp/ec/event/kbpk2025/",
     },
@@ -124,7 +124,7 @@ export const works: Work[] = [
         tech: ["HTML", "SCSS", "JavaScript"],
         type: "client works",
         description:
-            "花王株式会社「メリット osolo」のコーディングを担当しました。\nレスポンシブ対応など。",
+            "ロート製薬「第二回和漢川柳コンテスト」のコーディングを担当しました。レスポンシブ対応など。",
         image: "../images/osolo.webp",
         url: "https://jp.rohto.com/wakansen/senryu/",
     },
