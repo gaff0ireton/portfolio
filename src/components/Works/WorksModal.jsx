@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useId, useRef } from "react";
 
 export default function WorksModal({ works, state, setShow, clickedIndex, nextFunc, prevFunc }) {
     const dialogRef = useRef(null);
@@ -11,8 +11,12 @@ export default function WorksModal({ works, state, setShow, clickedIndex, nextFu
         }
     }, [state]);
 
+    const titleId = useId();
+
     return (
-        <dialog className="worksModal"
+        <dialog
+            aria-labelledby={titleId}
+            className="worksModal"
             ref={dialogRef}
             onClose={() => setShow(false)}>
             <article className="worksModal__inner" data-work-id={works[clickedIndex].id}>
@@ -33,7 +37,8 @@ export default function WorksModal({ works, state, setShow, clickedIndex, nextFu
                     <div className="worksModal__textBox">
                         <hgroup className="worksModal__heading">
                             <p className="worksModal__label">{works[clickedIndex].category}</p>
-                            <h3 className="worksModal__title">{works[clickedIndex].title}</h3>
+                            <h3
+                                id={titleId} className="worksModal__title">{works[clickedIndex].title}</h3>
                             <p className="worksModal__client">{works[clickedIndex].client}</p>
                         </hgroup>
                         <dl className="worksModal__detail">
