@@ -1,7 +1,6 @@
 import { useState } from "react";
 import WorksModal from "./WorksModal";
 import { works } from "../../data/works";
-const featuredWorks = works.slice(0, 5);
 
 export default function Works({ works }) {
     const [show, setShow] = useState(false);
@@ -71,7 +70,7 @@ export default function Works({ works }) {
                 })
             }
             <WorksModal
-                works={featuredWorks}
+                works={works}
                 state={show}
                 setShow={setShow}
                 clickedIndex={currentIndex}
