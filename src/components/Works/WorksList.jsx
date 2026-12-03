@@ -1,6 +1,5 @@
 import { useState } from "react";
 import WorksModal from "./WorksModal";
-import { works } from "../../data/works";
 
 export default function Works({ works }) {
     const [show, setShow] = useState(false);
