@@ -12,7 +12,9 @@ export default function WorksModal({ works, state, setShow, clickedIndex, nextFu
     }, [state]);
 
     return (
-        <dialog className="worksModal" ref={dialogRef}>
+        <dialog className="worksModal"
+            ref={dialogRef}
+            onClose={() => setShow(false)}>
             <article className="worksModal__inner" key={works[clickedIndex].id} data-work-id={works[clickedIndex].id}>
                 <div className="worksModal__header">
                     <button className="worksModal__back" type="button"
