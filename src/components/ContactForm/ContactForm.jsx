@@ -72,6 +72,11 @@ export default function ContactForm({ data }) {
 
         if (hasError) {
             e.preventDefault();
+            const result = data.find(({ key }) => nextErrors[key]);
+            if (result) {
+                const input = form.elements.namedItem(result.key);
+                input?.focus();
+            }
         }
     };
 
@@ -103,6 +108,10 @@ export default function ContactForm({ data }) {
                                     )}
                                     name={item.key}
                                     value={formData[item.key]}
+                                    aria-invalid={Boolean(errors[item.key])}
+                                    aria-describedby={
+                                        errors[item.key] ? `${item.key}-error` : undefined
+                                    }
                                     placeholder={item.placeholder}
                                     onChange={handleChange}
                                     onBlur={handleBlur}
