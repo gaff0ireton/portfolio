@@ -132,7 +132,7 @@ export default function ContactForm({ data }) {
                             {errors[item.key] && (
                                 <p
                                     id={
-                                        errors[item.key] && `${item.key}-error`
+                                        `${item.key}-error`
                                     }
                                     className="formField__status-error">
                                     [!] INPUT_ERROR // {errors[item.key]}{item.key === 'email' && '_ADDRESS'}
