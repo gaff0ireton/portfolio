@@ -119,6 +119,10 @@ export default function ContactForm({ data }) {
                                     name={item.key}
                                     value={formData[item.key]}
                                     placeholder={item.placeholder}
+                                    aria-invalid={Boolean(errors[item.key])}
+                                    aria-describedby={
+                                        errors[item.key] ? `${item.key}-error` : undefined
+                                    }
                                     onChange={handleChange}
                                     onBlur={handleBlur}
                                     required
@@ -126,7 +130,11 @@ export default function ContactForm({ data }) {
                             )}
 
                             {errors[item.key] && (
-                                <p className="formField__status-error">
+                                <p
+                                    id={
+                                        errors[item.key] && `${item.key}-error`
+                                    }
+                                    className="formField__status-error">
                                     [!] INPUT_ERROR // {errors[item.key]}{item.key === 'email' && '_ADDRESS'}
                                 </p>
                             )}
