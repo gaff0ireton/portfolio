@@ -8,4 +8,5 @@ export default defineConfig({
       include: ['react-dom/client'],
     },
   },
+  prefetch: true,
 });
