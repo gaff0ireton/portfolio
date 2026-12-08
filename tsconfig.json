@@ -10,16 +10,16 @@
   "compilerOptions": {
     "jsx": "react-jsx",
     "jsxImportSource": "react",
-    "paths": {
-      "@/*": [
-        "./src/*"
-      ],
-      "@components/*": [
-        "./src/components/*"
-      ],
-      "@home/*": [
-        "./src/pages/_components/*"
-      ]
-    }
+    // "paths": {
+    //   "@/*": [
+    //     "./src/*"
+    //   ],
+    //   "@components/*": [
+    //     "./src/components/*"
+    //   ],
+    //   "@home/*": [
+    //     "./src/pages/_components/*"
+    //   ]
+    // }
   }
 }
