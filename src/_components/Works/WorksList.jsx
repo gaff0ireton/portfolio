@@ -30,7 +30,11 @@ export default function Works({ works }) {
                             </p>
 
                             <div className="worksCard__image">
-                                <img src={work.image} alt={work.title} />
+                                <img
+                                    src={work.image.src}
+                                    width={work.image.width}
+                                    height={work.image.height}
+                                    alt={work.title} />
                             </div>
 
                             <div className="worksCard__content">

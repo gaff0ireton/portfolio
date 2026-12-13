@@ -1,4 +1,22 @@
-// src/data/works.ts
+import type { ImageMetadata } from "astro";
+
+const images = import.meta.glob<ImageMetadata>(
+    "/src/assets/images/works/*.{jpg,jpeg,png,webp,avif}",
+    {
+        eager: true,
+        import: "default",
+    }
+);
+
+const getImage = (fileName: string): ImageMetadata => {
+    const image = images[`/src/assets/images/works/${fileName}`];
+
+    if (!image) {
+        throw new Error(`画像が見つかりません: ${fileName}`);
+    }
+
+    return image;
+};
 
 export type Work = {
     id: number;
@@ -11,7 +29,7 @@ export type Work = {
     type: string;
     description: string;
     remarks?: string;
-    image: string;
+    image: ImageMetadata;
     url: string;
 };
 
@@ -28,7 +46,7 @@ export const works: Work[] = [
         description:
             "花王株式会社「メリット osolo」のコーディングを担当しました。\nレスポンシブ対応、アニメーション実装など。",
         remarks: "",
-        image: "../images/osolo.webp",
+        image: getImage("img_osolo.webp"),
         url: "https://www.kao.co.jp/merit/osolo/",
     },
     {
@@ -41,7 +59,7 @@ export const works: Work[] = [
         type: "personal works",
         description:
             "本サイト。\nデザインから実装までを担当。",
-        image: "../images/osolo.webp",
+        image: getImage("img_portfolio.png"),
         url: "https://gaff0ireton.github.io/portfolio/",
     },
     {
@@ -55,7 +73,7 @@ export const works: Work[] = [
         type: "client works",
         description:
             "ロート製薬「ロートデジアイ」のコーディングを担当しました。\nレスポンシブ対応、アニメーション実装など。",
-        image: "../images/osolo.webp",
+        image: getImage("img_digieye.png"),
         url: "https://jp.rohto.com/digieye/",
     },
     {
@@ -68,7 +86,7 @@ export const works: Work[] = [
         type: "personal works",
         description:
             "自分用gitコマンド検索アプリ。",
-        image: "../images/osolo.webp",
+        image: getImage("img_git-app.png"),
         url: "https://gaff0ireton.github.io/git-app/",
     },
     {
@@ -82,7 +100,7 @@ export const works: Work[] = [
         type: "client works",
         description:
             "セイコーウォッチ「1965 ダイバー」のコーディングを担当しました。\nレスポンシブ対応など。",
-        image: "../images/osolo.webp",
+        image: getImage("img_diary.webp"),
         url: "https://www.seikowatches.com/jp-ja/products/prospex/special/60th_vote/",
     },
     {
@@ -111,7 +129,7 @@ export const works: Work[] = [
         type: "client works",
         description:
             "エプソン「氣志團万博2025 推し活応援部」のコーディングを担当しました。\nレスポンシブ対応、アニメーション実装、スライダー実装など。",
-        image: "../images/osolo.webp",
+        image: getImage("img_kbpk2025.png"),
         url: "https://www.epson.jp/ec/event/kbpk2025/",
     },
     {
@@ -138,7 +156,7 @@ export const works: Work[] = [
         type: "personal works",
         description:
             "訓練校でのチーム制作で、架空のカフェサイトを制作しました。",
-        image: "../images/osolo.webp",
+        image: getImage("img_is-coffee.webp"),
         url: "https://is-coffee.vercel.app/",
     },
     {
@@ -151,7 +169,7 @@ export const works: Work[] = [
         type: "personal works",
         description:
             "訓練中の課題で、日記サイトを制作しました。",
-        image: "../images/osolo.webp",
+        image: getImage("img_diary.webp"),
         url: "https://gaff0ireton.github.io/summer_vacation/",
     },
     {
@@ -164,7 +182,7 @@ export const works: Work[] = [
         type: "personal works",
         description:
             "自主制作で、架空のカフェサイトを制作しました。",
-        image: "../images/osolo.webp",
+        image: getImage("img_cafe-campanula.png"),
         url: "https://gaff0ireton.github.io/Cafe-Campanula/",
     },
 ];
