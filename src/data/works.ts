@@ -55,7 +55,7 @@ export const works: Work[] = [
         category: "WEB SITE",
         role: ["コーディング", "デザイン"],
         year: "2026/07",
-        tech: ["Astro", "React", "SCSS", "TypeScript", "GSAP"],
+        tech: ["Astro", "React", "SCSS", "TypeScript", "GSAP", "Three.js", "React Three Fiber"],
         type: "personal works",
         description:
             "本サイト。\nデザインから実装までを担当。",
@@ -79,7 +79,7 @@ export const works: Work[] = [
     {
         id: 4,
         title: "git-app",
-        category: "WEB AP",
+        category: "WEB APP",
         role: ["コーディング", "デザイン"],
         year: "2026/10",
         tech: ["Astro", "React", "SCSS", "TypeScript"],
@@ -149,7 +149,7 @@ export const works: Work[] = [
         title: "diary-site",
         category: "WEB SITE",
         role: ["コーディング", "デザイン"],
-        year: "2026/8",
+        year: "2026/08",
         tech: ["Astro", "SCSS", "JavaScript"],
         type: "personal works",
         description:
