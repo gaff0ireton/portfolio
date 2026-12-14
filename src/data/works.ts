@@ -89,7 +89,7 @@ export const works: Work[] = [
         description:
             "Gitコマンドを効率的に検索・参照するために制作したWebアプリケーションです。\nキーワード検索やカテゴリによる絞り込み、コマンドの編集機能を実装しました。\nReactの状態管理やコンポーネント間のデータ受け渡し、TypeScriptによる型定義を活用し、機能の拡張性とコードの保守性を意識して設計しました。",
         image: getImage("img_git-app.png"),
-        url: "https://gaff0ireton.github.io/git-app/",
+        url: "https://git-app-jade.vercel.app/",
         repositoryUrl: "https://github.com/gaff0ireton/git-app",
     },
     {
