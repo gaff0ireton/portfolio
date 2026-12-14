@@ -9,6 +9,13 @@ import WorksIndex from '../../_components/Works/WorksIndex.astro';
 <Layout>
   <main>
     <div class="main-wrapper">
+      <a href={import.meta.env.BASE_URL} class="back-home">
+        <span class="back-home__command">← cd ..</span>
+        <span class="back-home__label">BACK TO TOP</span>
+        <span class="back-home__path" aria-hidden="true">
+          /works/
+        </span>
+      </a>
       <WorksIndex />
     </div>
   </main>

@@ -63,6 +63,17 @@ export default function WorksModal({ works, state, setShow, clickedIndex, nextFu
                         <a href={works[clickedIndex].url} className="view-site" target="_blank">
                             view site
                         </a>
+                        {works[clickedIndex].repositoryUrl && (
+                            <a
+                                href={works[clickedIndex].repositoryUrl}
+                                className="view-source"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                <span>VIEW SOURCE / GITHUB</span>
+                                <span aria-hidden="true">↗</span>
+                            </a>
+                        )}
                     </div>
                 </div>
                 <div className="worksModal__nav" aria-label="作品の切り替え">

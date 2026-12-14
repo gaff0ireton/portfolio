@@ -333,6 +333,25 @@
         .view-site {
             @extend %button;
         }
+
+        .view-source {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: .75rem 1rem;
+            border: 1px solid $subColor;
+            color: $mainColor;
+            font-size: .875rem;
+            transition: .25s;
+
+            &:hover,
+            &:focus-visible {
+                background-color: $mainColor;
+                border-color: $mainColor;
+                color: $bgColor;
+            }
+        }
     }
 
     &Index {
@@ -473,5 +492,34 @@
             border-right: 2px solid $mainColor;
             border-bottom: 2px solid $mainColor;
         }
+    }
+}
+
+.back-home {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: .75rem 1rem;
+    margin: 2rem 0;
+    border: 1px solid $subColor;
+    color: $mainColor;
+    font-size: .875rem;
+    transition: .25s;
+
+    &__command {
+        font-weight: 700;
+        padding-right: .75rem;
+        border-right: 1px solid $subColor;
+    }
+
+    &__path {
+        margin-left: auto;
+        color: $subColor;
+    }
+
+    &:hover,
+    &:focus-visible {
+        background-color: rgba($mainColor, .08);
+        border-color: $mainColor;
     }
 }
