@@ -31,6 +31,7 @@ export type Work = {
     remarks?: string;
     image: ImageMetadata;
     url: string;
+    repositoryUrl?: string
 };
 
 export const works: Work[] = [
@@ -61,6 +62,7 @@ export const works: Work[] = [
             "自身の制作実績やスキルを紹介するポートフォリオサイトです。\nAstroをベースに、ReactによるインタラクティブなUI、TypeScriptによるデータ管理、GSAPによるアニメーションを実装しました。\nメインビジュアルにはThree.js・React Three Fiberを採用し、マウスの動きに反応する3Dオブジェクトを制作。コンポーネントの再利用性や保守性、アクセシビリティにも配慮しながら、デザインから実装まで一貫して行いました。",
         image: getImage("img_portfolio.png"),
         url: "https://gaff0ireton.github.io/portfolio/",
+        repositoryUrl: "https://github.com/gaff0ireton/portfolio",
     },
     {
         id: 3,
@@ -88,6 +90,7 @@ export const works: Work[] = [
             "Gitコマンドを効率的に検索・参照するために制作したWebアプリケーションです。\nキーワード検索やカテゴリによる絞り込み、コマンドの編集機能を実装しました。\nReactの状態管理やコンポーネント間のデータ受け渡し、TypeScriptによる型定義を活用し、機能の拡張性とコードの保守性を意識して設計しました。",
         image: getImage("img_git-app.png"),
         url: "https://gaff0ireton.github.io/git-app/",
+        repositoryUrl: "https://github.com/gaff0ireton/git-app",
     },
     {
         id: 5,
@@ -143,6 +146,7 @@ export const works: Work[] = [
             "職業訓練校でのチーム制作課題として、架空のカフェのWebサイトを制作しました。\nユーザー体験を意識したデザインに加え、商品一覧の絞り込みや並べ替え、カート機能など、ECサイトを想定した機能を実装しました。\nチームでの制作を通じて、メンバー間での情報共有や役割分担を意識しながら開発に取り組みました。",
         image: getImage("img_is-coffee.webp"),
         url: "https://is-coffee.vercel.app/",
+        repositoryUrl: "https://github.com/gaff0ireton/is-coffee",
     },
     {
         id: 9,
@@ -156,18 +160,20 @@ export const works: Work[] = [
             "職業訓練校の課題として制作した、夏休みの日々の出来事を記録する日記サイトです。\nAstroを用いて日記のデータと表示部分を分離し、コンポーネントの再利用によって記事の追加や更新がしやすい構成にしました。\nIntersection Observer APIを活用したスクロールアニメーションや、アンカーリンクによるページ内移動を実装し、楽しみながら閲覧できるサイトを目指しました。",
         image: getImage("img_diary.webp"),
         url: "https://gaff0ireton.github.io/summer_vacation/",
+        repositoryUrl: "https://github.com/gaff0ireton/summer_vacation"
     },
     {
         id: 10,
         title: "Cafe Campanula",
         category: "WEB SITE",
         role: ["コーディング", "デザイン"],
-        year: "2026/8",
+        year: "2026/08",
         tech: ["HTML", "SCSS", "JavaScript"],
         type: "personal works",
         description:
             "サメをテーマとした架空のカフェのWebサイトです。\n店舗のコンセプトに合わせたビジュアルデザインからコーディングまで一貫して行いました。\nSVGを用いたローディング演出やドロワーメニュー、Swiperを利用したスライダーなどを取り入れ、店舗の世界観を楽しめるインタラクティブなサイトを目指しました。",
         image: getImage("img_cafe-campanula.png"),
         url: "https://gaff0ireton.github.io/Cafe-Campanula/",
+        repositoryUrl: "https://github.com/gaff0ireton/Cafe-Campanula"
     },
 ];
