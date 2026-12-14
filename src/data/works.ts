@@ -100,26 +100,11 @@ export const works: Work[] = [
         type: "client works",
         description:
             "セイコーウォッチ「1965 ダイバー」のコーディングを担当しました。\nレスポンシブ対応など。",
-        image: getImage("img_diary.webp"),
+        image: getImage("img_60th_vote.png"),
         url: "https://www.seikowatches.com/jp-ja/products/prospex/special/60th_vote/",
     },
     {
         id: 6,
-        title: "ハイチオール リンクルメラノブースター",
-        category: "WEB SITE",
-        client: "エスエス製薬",
-        role: ["コーディング"],
-        year: "2025/09",
-        tech: ["HTML", "SCSS", "JavaScript"],
-        type: "client works",
-        description:
-            "エスエス製薬「ハイチオール リンクルメラノブースター」のコーディングを担当しました。\nレスポンシブ対応など。",
-        remarks: "",
-        image: "../images/osolo.webp",
-        url: "https://www.ssp.co.jp/hythiol/products/hwmb/",
-    },
-    {
-        id: 7,
         title: "氣志團万博2025 推し活応援部",
         category: "WEB SITE",
         client: "エプソン",
@@ -133,7 +118,7 @@ export const works: Work[] = [
         url: "https://www.epson.jp/ec/event/kbpk2025/",
     },
     {
-        id: 8,
+        id: 7,
         title: "第二回和漢川柳コンテスト",
         category: "WEB SITE",
         client: "ロート製薬",
@@ -143,11 +128,11 @@ export const works: Work[] = [
         type: "client works",
         description:
             "ロート製薬「第二回和漢川柳コンテスト」のコーディングを担当しました。レスポンシブ対応など。",
-        image: "../images/osolo.webp",
+        image: getImage("img_wakansen.png"),
         url: "https://jp.rohto.com/wakansen/senryu/",
     },
     {
-        id: 9,
+        id: 8,
         title: "is Coffee",
         category: "WEB SITE",
         role: ["コーディング", "デザイン"],
@@ -160,7 +145,7 @@ export const works: Work[] = [
         url: "https://is-coffee.vercel.app/",
     },
     {
-        id: 10,
+        id: 9,
         title: "diary-site",
         category: "WEB SITE",
         role: ["コーディング", "デザイン"],
@@ -173,7 +158,7 @@ export const works: Work[] = [
         url: "https://gaff0ireton.github.io/summer_vacation/",
     },
     {
-        id: 11,
+        id: 10,
         title: "Cafe Campanula",
         category: "WEB SITE",
         role: ["コーディング", "デザイン"],
