@@ -33,7 +33,8 @@ export default function WorksIndexList({ works }) {
                                             src={work.image.src}
                                             width={work.image.width}
                                             height={work.image.height}
-                                            alt={work.title} />
+                                            alt={work.title}
+                                            loading="lazy" />
                                     </div>
                                     <div className="worksIndex__text">
                                         <p className="worksIndex__label">{String(index + 1).padStart(2, '0')} / {work.category}</p>

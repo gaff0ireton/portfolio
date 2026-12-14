@@ -34,7 +34,8 @@ export default function Works({ works }) {
                                     src={work.image.src}
                                     width={work.image.width}
                                     height={work.image.height}
-                                    alt={work.title} />
+                                    alt={work.title}
+                                    loading="lazy" />
                             </div>
 
                             <div className="worksCard__content">

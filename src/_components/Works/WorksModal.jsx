@@ -35,7 +35,8 @@ export default function WorksModal({ works, state, setShow, clickedIndex, nextFu
                         <img src={works[clickedIndex].image.src}
                             width={works[clickedIndex].image.width}
                             height={works[clickedIndex].image.height}
-                            alt={works[clickedIndex].title} />
+                            alt={works[clickedIndex].title}
+                            loading="lazy" />
                     </div>
                     <div className="worksModal__textBox">
                         <hgroup className="worksModal__heading">
