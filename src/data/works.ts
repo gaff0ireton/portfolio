@@ -56,7 +56,7 @@ export const works: Work[] = [
         category: "WEB SITE",
         role: ["コーディング", "デザイン"],
         year: "2026/07",
-        tech: ["Astro", "React", "SCSS", "TypeScript", "GSAP", "Three.js", "React Three Fiber"],
+        tech: ["Astro", "React", "SCSS", "TypeScript", "GSAP", "Three.js"],
         type: "personal works",
         description:
             "自身の制作実績やスキルを紹介するポートフォリオサイトです。\nAstroをベースに、ReactによるインタラクティブなUI、TypeScriptによるデータ管理、GSAPによるアニメーションを実装しました。\nメインビジュアルにはThree.js・React Three Fiberを採用し、マウスの動きに反応する3Dオブジェクトを制作。コンポーネントの再利用性や保守性、アクセシビリティにも配慮しながら、デザインから実装まで一貫して行いました。",

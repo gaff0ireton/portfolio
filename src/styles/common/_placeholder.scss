@@ -43,44 +43,85 @@
 }
 
 %button {
-	color: $mainColor;
-	font-family: "Source Han Sans JP", sans-serif;
-	font-weight: 700;
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	gap: 1em;
-	width: 100%;
-	padding: .875rem 1rem;
-	border: 2px solid currentColor;
-	font-size: 1.5rem;
+	--cut: 12px;
+	--accent: #00fe91;
+
+	display: block;
 	text-align: center;
 	position: relative;
+	isolation: isolate;
 	text-transform: uppercase;
+	text-align: center;
+	padding: 1rem 2rem;
+	font-family: "Source Han Sans JP", sans-serif;
+	color: #fff;
+	background: var(--accent);
+	border: none;
+	cursor: pointer;
 
-	@include mq() {
-		font-size: vw(16, 375);
-		padding: vw(7, 375) vw(8, 375);
-		gap: vw(16, 375);
+	clip-path: polygon(0 0,
+			calc(100% - var(--cut)) 0,
+			100% var(--cut),
+			100% 100%,
+			var(--cut) 100%,
+			0 calc(100% - var(--cut)));
+
+	transition: color 0.25s;
+
+	&::before {
+		content: "";
+		position: absolute;
+		inset: 1px;
+		z-index: -1;
+		background: #080a09;
+		clip-path: inherit;
+		transition: background-color 0.25s;
 	}
 
-	&:before,
-	&::after {
-		content: '';
-		width: .5em;
-		align-self: center;
-		height: 1.5em;
-		border-top: 2px solid $mainColor;
-		border-bottom: 2px solid $mainColor;
+	&:hover,
+	&:focus-visible {
+		color: #080a09;
+
+		&::before {
+			background-color: var(--accent);
+		}
 	}
 
-	&:before {
-		border-left: 2px solid $mainColor;
-	}
+	// display: flex;
+	// justify-content: center;
+	// align-items: center;
+	// gap: 1em;
+	// width: 100%;
+	// padding: .875rem 1rem;
+	// border: 2px solid currentColor;
+	// font-size: 1.5rem;
+	// text-align: center;
+	// position: relative;
+	// text-transform: uppercase;
 
-	&::after {
-		border-right: 2px solid $mainColor;
-	}
+	// @include mq() {
+	// 	font-size: vw(16, 375);
+	// 	padding: vw(7, 375) vw(8, 375);
+	// 	gap: vw(16, 375);
+	// }
+
+	// &:before,
+	// &::after {
+	// 	content: '';
+	// 	width: .5em;
+	// 	align-self: center;
+	// 	height: 1.5em;
+	// 	border-top: 2px solid $mainColor;
+	// 	border-bottom: 2px solid $mainColor;
+	// }
+
+	// &:before {
+	// 	border-left: 2px solid $mainColor;
+	// }
+
+	// &::after {
+	// 	border-right: 2px solid $mainColor;
+	// }
 }
 
 %section {

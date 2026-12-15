@@ -63,7 +63,8 @@ export default function WorksModal({ works, state, setShow, clickedIndex, nextFu
                         {
                             works[clickedIndex].title !== '2026 PORTFOLIO' && (
                                 <a href={works[clickedIndex].url} className="view-site" target="_blank">
-                                    view site
+                                    <span>view site</span>
+                                    <span aria-hidden="true">↗</span>
                                 </a>
                             )
                         }
