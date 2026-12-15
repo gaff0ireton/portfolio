@@ -75,6 +75,11 @@
             margin-top: 1rem;
             caret-shape: block;
 
+            &::placeholder {
+                color: $mainColor;
+                opacity: .75;
+            }
+
             @include mq() {
                 padding: vw(14, 750) vw(16, 750);
                 margin-top: vw(16, 750);
@@ -96,6 +101,10 @@
             &.is-error {
                 border: 2px solid $acColor;
                 color: $acColor;
+
+                &::placeholder {
+                    color: $acColor;
+                }
             }
         }
 
