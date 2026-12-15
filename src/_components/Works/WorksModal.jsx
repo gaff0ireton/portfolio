@@ -60,9 +60,13 @@ export default function WorksModal({ works, state, setShow, clickedIndex, nextFu
                             </div>
                         </dl>
                         <p className="worksModal__caption">{works[clickedIndex].description}</p>
-                        <a href={works[clickedIndex].url} className="view-site" target="_blank">
-                            view site
-                        </a>
+                        {
+                            works[clickedIndex].title !== '2026 PORTFOLIO' && (
+                                <a href={works[clickedIndex].url} className="view-site" target="_blank">
+                                    view site
+                                </a>
+                            )
+                        }
                         {works[clickedIndex].repositoryUrl && (
                             <a
                                 href={works[clickedIndex].repositoryUrl}

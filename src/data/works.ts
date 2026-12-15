@@ -30,7 +30,7 @@ export type Work = {
     description: string;
     remarks?: string;
     image: ImageMetadata;
-    url: string;
+    url?: string;
     repositoryUrl?: string
 };
 
@@ -61,7 +61,6 @@ export const works: Work[] = [
         description:
             "自身の制作実績やスキルを紹介するポートフォリオサイトです。\nAstroをベースに、ReactによるインタラクティブなUI、TypeScriptによるデータ管理、GSAPによるアニメーションを実装しました。\nメインビジュアルにはThree.js・React Three Fiberを採用し、マウスの動きに反応する3Dオブジェクトを制作。コンポーネントの再利用性や保守性、アクセシビリティにも配慮しながら、デザインから実装まで一貫して行いました。",
         image: getImage("img_portfolio.png"),
-        url: "https://gaff0ireton.github.io/portfolio/",
         repositoryUrl: "https://github.com/gaff0ireton/portfolio",
     },
     {
