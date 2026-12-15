@@ -14,8 +14,11 @@ import WorksList from './WorksList';
 
   <WorksList works={featuredWorks} client:load />
 
-  <a class="view-all" href="../works/">
-    view more
+  <a href="../works/" class="worksLink">
+    <span>VIEW ALL WORKS</span>
+    <svg class="worksLink__arrow" width="28" height="16" viewBox="0 0 28 16" fill="none" aria-hidden="true">
+      <path d="M1 8H27M20 1L27 8L20 15" stroke="currentColor" stroke-width="1.5" />
+    </svg>
   </a>
 </section>
 

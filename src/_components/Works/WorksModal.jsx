@@ -21,9 +21,16 @@ export default function WorksModal({ works, state, setShow, clickedIndex, nextFu
             onClose={() => setShow(false)}>
             <article className="worksModal__inner" data-work-id={works[clickedIndex].id}>
                 <div className="worksModal__header">
-                    <button className="worksModal__back" type="button"
-                        onClick={() => setShow(false)}>
-                        ◀︎BACK
+                    <button
+                        type="button"
+                        className="backButton"
+                        onClick={() => setShow(false)}
+                        aria-label="作品詳細を閉じる"
+                    >
+                        <span className="backButton__icon">
+                            ←
+                        </span>
+                        <span>BACK</span>
                     </button>
                     <p className="worksModal__number">
                         <span>{String(clickedIndex + 1).padStart(2, '0')}</span>

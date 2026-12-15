@@ -8,9 +8,86 @@
     }
 
     >a {
-        @extend %button;
-        max-width: 450px;
-        margin: 0 auto;
+        --accent: #00fe91;
+
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+        width: fit-content;
+        padding: 20px 32px;
+        margin-inline: auto;
+
+        color: #fff;
+        font-size: 18px;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        text-decoration: none;
+
+        transition: color 0.3s ease;
+
+        &::before,
+        &::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            width: 16px;
+            height: 100%;
+            box-sizing: border-box;
+
+            border-block: 1px solid var(--accent);
+            pointer-events: none;
+            transition: transform 0.3s ease;
+        }
+
+        &::before {
+            left: 0;
+            border-left: 1px solid var(--accent);
+        }
+
+        &::after {
+            right: 0;
+            border-right: 1px solid var(--accent);
+        }
+
+        &__arrow {
+            flex-shrink: 0;
+            color: var(--accent);
+            transition: transform 0.3s ease;
+        }
+
+        &:hover,
+        &:focus-visible {
+            color: var(--accent);
+
+            &::before {
+                transform: translateX(-8px);
+            }
+
+            &::after {
+                transform: translateX(8px);
+            }
+
+            .worksLink__arrow {
+                transform: translateX(4px);
+            }
+        }
+
+        &:focus-visible {
+            outline: 1px solid var(--accent);
+            outline-offset: 12px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            &,
+            &::before,
+            &::after,
+            &__arrow {
+                transition: none;
+            }
+        }
 
         @include mq() {
             margin-top: vw(28, 375);
@@ -149,7 +226,7 @@
             }
         }
 
-        button {
+        &__button {
             @extend %button;
             grid-column: 3/4;
 
@@ -180,12 +257,75 @@
             justify-content: space-between;
         }
 
-        &__back {
-            font-size: 1.5rem;
-            color: $mainColor;
+        .backButton {
+            --accent: #00fe91;
+            --background: #080b09;
 
-            @include mq() {
-                font-size: vw(16, 375);
+            display: inline-flex;
+            align-items: center;
+            gap: 16px;
+            width: fit-content;
+            padding: 0;
+
+            color: #fff;
+            background: transparent;
+            border: none;
+            font-family: inherit;
+            font-size: 18px;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            cursor: pointer;
+
+            transition: color 0.25s ease;
+
+            &__icon {
+                display: grid;
+                place-items: center;
+                width: 44px;
+                height: 44px;
+                flex-shrink: 0;
+
+                color: var(--background);
+                background: var(--accent);
+                border: 1px solid var(--accent);
+                box-sizing: border-box;
+
+                transition:
+                    color 0.25s ease,
+                    background-color 0.25s ease;
+
+                svg {
+                    display: block;
+                    transition: transform 0.25s ease;
+                }
+            }
+
+            &:hover,
+            &:focus-visible {
+                color: var(--accent);
+
+                .backButton__icon {
+                    color: var(--accent);
+                    background: transparent;
+
+                    svg {
+                        transform: translateX(-4px);
+                    }
+                }
+            }
+
+            &:focus-visible {
+                outline: 1px solid var(--accent);
+                outline-offset: 6px;
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+
+                &,
+                &__icon,
+                &__icon svg {
+                    transition: none;
+                }
             }
         }
 

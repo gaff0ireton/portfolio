@@ -66,8 +66,9 @@ export default function Works({ works }) {
                                     setShow(true)
                                     setCurrentIndex(index)
                                 }}
-                                className="view-project" data-work-id={work.id}>
-                                view project
+                                className="worksCard__button" data-work-id={work.id}>
+                                <span>view project</span>
+                                <span>→</span>
                             </button>
                         </article>
                     );
